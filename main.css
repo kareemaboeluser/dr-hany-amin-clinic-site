@@ -5,3 +5,5 @@
 .cv-monitor-head{letter-spacing:normal!important}
 .cv-monitor-foot{letter-spacing:normal!important}
 .cv-label{letter-spacing:normal!important}
+/* qa-typo: Arabic labels never take letter-spacing */
+b, i{letter-spacing:normal!important}
