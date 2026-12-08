@@ -7,3 +7,6 @@
 .cv-label{letter-spacing:normal!important}
 /* qa-typo: Arabic labels never take letter-spacing */
 b, i{letter-spacing:normal!important}
+
+/* arabic tracking: elements measured live with non-zero tracking */
+.cv-sub{letter-spacing:normal!important}
