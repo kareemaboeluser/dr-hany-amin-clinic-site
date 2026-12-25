@@ -337,7 +337,7 @@ export function App() {
             <input className="cv-radio" type="radio" name="cvtab" id="cv-t1" defaultChecked />
             <input className="cv-radio" type="radio" name="cvtab" id="cv-t2" />
             <input className="cv-radio" type="radio" name="cvtab" id="cv-t3" />
-            <div className="cv-tabbar" role="tablist" aria-label="أقسام المركز">
+            <div className="cv-tabbar" aria-label="أقسام المركز">
               <label htmlFor="cv-t1" className="cv-tab">الفحوص</label>
               <label htmlFor="cv-t2" className="cv-tab">قلب الأطفال</label>
               <label htmlFor="cv-t3" className="cv-tab">كارت المتابعة</label>
